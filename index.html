@@ -173,7 +173,7 @@ footer{padding:38px 0 90px;border-top:1px solid var(--line);color:var(--mut);fon
     <h1>شنطتك الجاية<em>Lady Bags Addicted</em></h1>
     <p class="lead">أحدث موديلات الشنط الحريمي والمحافظ من The BAG SHOP الإسماعيلية. اختاري، ضيفي للسلة، وابعتي طلبك على واتساب في ثواني.</p>
     <div class="btns"><a href="#shop" class="btn p">تسوقي الآن ↓</a><a href="https://wa.me/201014333999" class="btn g" target="_blank" rel="noopener">كلمينا واتساب</a></div>
-    <div class="stats"><div><b data-n="4400">+4,400</b><span>متابع على فيسبوك</span></div><div><b data-n="20">20</b><span>موديل متاح</span></div><div><b>🚚</b><span>شحن لكل المحافظات</span></div></div>
+    <div class="stats"><div><b>+4,400</b><span>متابع على فيسبوك</span></div><div><b>20</b><span>موديل متاح</span></div><div><b><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#ee3b2b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13v10H1z"/><path d="M14 9h4l4 4v3h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></b><span>شحن لكل المحافظات</span></div></div>
   </div>
   <div class="stack">
     <div class="c c1"><img src="photos/p03.jpg" alt="شنطة"></div>
@@ -307,8 +307,8 @@ $('#send').onclick=()=>{
   window.open(`https://wa.me/${WA}?text=${encodeURIComponent(m)}`,'_blank');
 };
 addEventListener('scroll',()=>$('#nav').classList.toggle('s',scrollY>30),{passive:true});
-document.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n;let s=null;const o=new IntersectionObserver(([e])=>{if(!e.isIntersecting)return;o.disconnect();const f=t=>{s=s||t;const k=Math.min((t-s)/1400,1);el.textContent=Math.round(n*(1-Math.pow(1-k,3))).toLocaleString('en')+(n>1000?'+':'');k<1&&requestAnimationFrame(f)};requestAnimationFrame(f)});o.observe(el)});
 render();drawCart();
 </script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
