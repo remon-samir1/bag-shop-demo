@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The BAG SHOP Ismailia | شنط حريمي</title>
+<meta name="description" content="أحدث الشنط الحريمي المستوردة والجلد الطبيعي - الإسماعيلية. اطلبي من الموقع مباشرة على واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Playfair+Display:ital,wght@1,700;1,900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0c0c0d;--ink2:#161618;--line:#26262a;--paper:#f6f2ec;--red:#ee3b2b;--gold:#e8c27a;--mut:#9a9a9f}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--ink);color:#fff;overflow-x:hidden;line-height:1.6}
+img{display:block;max-width:100%}
+button{font-family:inherit;cursor:pointer;border:0;color:inherit;background:none}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:auto;padding:0 20px}
+/* nav */
+nav{position:fixed;top:0;inset-inline:0;z-index:50;transition:.4s;padding:14px 0}
+nav.s{background:rgba(12,12,13,.82);backdrop-filter:blur(18px);padding:8px 0;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:900;font-size:1.25rem;letter-spacing:.5px}
+.logo b{color:var(--red)}
+.nl{display:flex;gap:26px;font-weight:600;font-size:.95rem}
+.nl a{opacity:.75;transition:.3s;position:relative}
+.nl a:hover{opacity:1}
+.nl a:after{content:"";position:absolute;inset-inline:0;bottom:-4px;height:2px;background:var(--red);transform:scaleX(0);transition:.3s}
+.nl a:hover:after{transform:scaleX(1)}
+.cartbtn{position:relative;display:flex;align-items:center;gap:8px;background:#fff;color:#000;padding:9px 18px;border-radius:99px;font-weight:700;font-size:.9rem;transition:.3s}
+.cartbtn:hover{transform:scale(1.06)}
+.cartbtn i{position:absolute;top:-6px;inset-inline-start:-6px;background:var(--red);color:#fff;border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-style:normal;font-size:.75rem;transition:.3s}
+.cartbtn i.pop{animation:pop .45s}
+@keyframes pop{50%{transform:scale(1.7)}}
+/* hero */
+.hero{min-height:100vh;display:grid;align-items:center;position:relative;overflow:hidden;padding:110px 0 60px}
+.hero:before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(238,59,43,.28),transparent 65%);top:-250px;inset-inline-end:-250px;animation:float 9s ease-in-out infinite}
+.hero:after{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(232,194,122,.14),transparent 65%);bottom:-260px;inset-inline-start:-200px;animation:float 11s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translate(30px,40px) scale(1.08)}}
+.hg{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;position:relative;z-index:2}
+.tag{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:rgba(255,255,255,.04);padding:6px 16px;border-radius:99px;font-size:.85rem;color:var(--gold);margin-bottom:22px}
+.tag:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 12px var(--red)}
+h1{font-size:clamp(2.4rem,6vw,4.8rem);line-height:1.12;font-weight:900;letter-spacing:-1px}
+h1 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--red);font-weight:900;display:block;direction:ltr;text-align:right}
+.hero p.lead{color:#c9c9cd;font-size:1.1rem;max-width:520px;margin:20px 0 32px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:14px 30px;border-radius:99px;font-weight:700;font-size:1rem;transition:.35s;display:inline-flex;gap:10px;align-items:center}
+.btn.p{background:var(--red);color:#fff;box-shadow:0 10px 40px -10px var(--red)}
+.btn.p:hover{transform:translateY(-3px);box-shadow:0 18px 50px -10px var(--red)}
+.btn.g{border:1px solid #3a3a40}
+.btn.g:hover{background:#fff;color:#000}
+.stats{display:flex;gap:34px;margin-top:44px}
+.stats div b{display:block;font-size:1.9rem;font-weight:900}
+.stats div span{color:var(--mut);font-size:.85rem}
+.stack{position:relative;height:560px}
+.stack .c{position:absolute;border-radius:26px;overflow:hidden;box-shadow:0 30px 80px -20px #000;border:1px solid #2c2c31;transition:transform .5s}
+.stack .c img{width:100%;height:100%;object-fit:cover}
+.c1{width:62%;height:78%;top:0;inset-inline-end:0;transform:rotate(4deg);animation:bob 7s ease-in-out infinite}
+.c2{width:50%;height:56%;bottom:0;inset-inline-start:0;transform:rotate(-6deg);animation:bob 8s ease-in-out infinite reverse;z-index:2}
+.c3{width:34%;height:34%;top:38%;inset-inline-start:30%;transform:rotate(9deg);z-index:3;animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{translate:0 -16px}}
+.mq{border-block:1px solid var(--line);background:var(--ink2);overflow:hidden;padding:16px 0;white-space:nowrap}
+.mq div{display:inline-flex;gap:50px;animation:mq 28s linear infinite;font-weight:700;color:#cfcfd4}
+.mq span:nth-child(even){color:var(--red)}
+@keyframes mq{to{transform:translateX(50%)}}
+/* shop */
+section{padding:90px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.sh h2{font-size:clamp(1.8rem,4vw,2.9rem);font-weight:900;line-height:1.2}
+.sh h2 small{display:block;color:var(--red);font-size:.9rem;letter-spacing:2px;font-family:'Playfair Display',serif;font-style:italic}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:8px 20px;border-radius:99px;border:1px solid #33333a;font-weight:600;font-size:.9rem;transition:.3s}
+.chip:hover{border-color:#fff}
+.chip.on{background:#fff;color:#000;border-color:#fff}
+.search{background:var(--ink2);border:1px solid #33333a;color:#fff;padding:9px 18px;border-radius:99px;font-family:inherit;font-size:.9rem;width:190px;outline:0;transition:.3s}
+.search:focus{border-color:var(--red);width:230px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:var(--ink2);border:1px solid var(--line);border-radius:22px;overflow:hidden;position:relative;transition:transform .45s,border-color .3s,box-shadow .45s;opacity:0;transform:translateY(40px)}
+.card.in{opacity:1;transform:none}
+.card:hover{transform:translateY(-8px);border-color:#4a4a52;box-shadow:0 30px 60px -25px rgba(238,59,43,.35)}
+.card .im{aspect-ratio:1/1.12;overflow:hidden;background:#222;cursor:pointer;position:relative}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover .im img{transform:scale(1.1)}
+.badge{position:absolute;top:12px;inset-inline-start:12px;background:var(--red);color:#fff;font-size:.72rem;font-weight:700;padding:3px 12px;border-radius:99px;z-index:2}
+.qv{position:absolute;bottom:12px;inset-inline:12px;background:rgba(255,255,255,.92);color:#000;border-radius:99px;padding:8px;text-align:center;font-weight:700;font-size:.85rem;transform:translateY(70px);transition:.4s}
+.card:hover .qv{transform:none}
+.card .t{padding:16px 18px 18px}
+.card .cat{color:var(--mut);font-size:.75rem}
+.card h3{font-size:1rem;font-weight:700;margin:2px 0 12px;min-height:3.1em;line-height:1.55}
+.card .r{display:flex;align-items:center;justify-content:space-between}
+.price{font-weight:900;font-size:1.15rem}
+.price small{font-weight:600;font-size:.75rem;color:var(--mut)}
+.add{background:#fff;color:#000;border-radius:99px;padding:8px 16px;font-weight:700;font-size:.85rem;transition:.3s}
+.add:hover{background:var(--red);color:#fff;transform:scale(1.07)}
+.empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:60px}
+/* why */
+.why{background:var(--ink2);border-block:1px solid var(--line)}
+.wg{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.w{padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--ink);transition:.4s}
+.w:hover{transform:translateY(-6px);border-color:var(--red)}
+.w .ic{font-size:2rem;margin-bottom:12px}
+.w h4{font-size:1.1rem;margin-bottom:4px}
+.w p{color:var(--mut);font-size:.9rem}
+/* store */
+.store{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.store .sg{border-radius:26px;overflow:hidden;border:1px solid var(--line)}
+.store .sg img{width:100%}
+.store h2{font-size:2.3rem;font-weight:900;margin-bottom:12px}
+.store p{color:#c9c9cd;margin-bottom:8px}
+footer{padding:38px 0 90px;border-top:1px solid var(--line);color:var(--mut);font-size:.88rem;text-align:center}
+/* drawer */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.6);backdrop-filter:blur(4px);z-index:90;opacity:0;pointer-events:none;transition:.35s}
+.ov.on{opacity:1;pointer-events:auto}
+.dr{position:fixed;top:0;bottom:0;inset-inline-start:0;visibility:hidden;width:min(440px,100%);background:#111113;z-index:100;transform:translateX(102%);transition:transform .5s cubic-bezier(.2,.8,.2,1),visibility .5s;display:flex;flex-direction:column;border-inline-end:1px solid var(--line)}
+.dr.on{transform:none;visibility:visible}
+.dh{padding:20px 24px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);font-weight:900;font-size:1.2rem}
+.x{width:36px;height:36px;border-radius:50%;background:#222;font-size:1.1rem}
+.items{flex:1;overflow:auto;padding:14px 20px}
+.it{display:grid;grid-template-columns:70px 1fr auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);animation:slide .4s}
+@keyframes slide{from{opacity:0;transform:translateX(-30px)}}
+.it img{width:70px;height:78px;object-fit:cover;border-radius:12px}
+.it h5{font-size:.9rem;line-height:1.4}
+.it .p{color:var(--mut);font-size:.85rem}
+.q{display:inline-flex;align-items:center;gap:10px;margin-top:6px;background:#1f1f22;border-radius:99px;padding:2px 4px}
+.q button{width:26px;height:26px;border-radius:50%;background:#2e2e33}
+.q span{min-width:16px;text-align:center;font-weight:700}
+.rm{color:#777;font-size:1.1rem}
+.rm:hover{color:var(--red)}
+.df{padding:18px 24px;border-top:1px solid var(--line);display:grid;gap:10px}
+.df input,.df textarea{width:100%;background:#1b1b1e;border:1px solid #33333a;color:#fff;border-radius:14px;padding:11px 14px;font-family:inherit;font-size:.92rem;outline:0}
+.df input:focus,.df textarea:focus{border-color:var(--red)}
+.tot{display:flex;justify-content:space-between;font-weight:900;font-size:1.15rem}
+.wa{background:#25d366;color:#04200f;border-radius:99px;padding:14px;font-weight:900;font-size:1rem;transition:.3s;display:flex;justify-content:center;gap:10px}
+.wa:hover{transform:translateY(-2px);box-shadow:0 12px 30px -10px #25d366}
+.ce{text-align:center;color:var(--mut);padding:60px 0}
+/* modal */
+.md{position:fixed;inset:0;z-index:110;display:grid;place-items:center;padding:18px;opacity:0;pointer-events:none;transition:.35s}
+.md.on{opacity:1;pointer-events:auto}
+.mb{background:#131315;border:1px solid var(--line);border-radius:26px;max-width:860px;width:100%;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;transform:scale(.92);transition:.45s cubic-bezier(.2,.8,.2,1);max-height:92vh}
+.md.on .mb{transform:none}
+.mb img{width:100%;height:100%;object-fit:cover;min-height:340px}
+.mi{padding:34px 30px;display:flex;flex-direction:column;gap:12px;justify-content:center;position:relative}
+.mi .x{position:absolute;top:14px;inset-inline-end:14px}
+.mi h3{font-size:1.5rem;font-weight:900;line-height:1.3}
+.mi .price{font-size:1.7rem;color:var(--gold)}
+.mi p{color:#bdbdc2;font-size:.95rem}
+.mi ul{list-style:none;color:#bdbdc2;font-size:.9rem;display:grid;gap:4px}
+.mi li:before{content:"✓ ";color:var(--red);font-weight:900}
+.toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,120px);background:#fff;color:#000;padding:12px 26px;border-radius:99px;font-weight:700;z-index:200;transition:.5s cubic-bezier(.2,.8,.2,1);box-shadow:0 20px 50px -10px #000}
+.toast.on{transform:translate(-50%,0)}
+.fw{position:fixed;bottom:22px;inset-inline-end:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px #25d366;animation:ring 3s infinite}
+.fw svg{width:30px;height:30px;fill:#fff}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%,100%{box-shadow:0 0 0 22px rgba(37,211,102,0)}}
+.demo{position:fixed;bottom:22px;inset-inline-start:22px;z-index:55;background:rgba(255,255,255,.1);backdrop-filter:blur(10px);border:1px solid #3a3a40;border-radius:99px;padding:6px 14px;font-size:.72rem;color:#d6d6da}
+.rv{opacity:0;transform:translateY(34px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr);gap:14px}.wg{grid-template-columns:1fr 1fr}.hg,.store{grid-template-columns:1fr}.stack{height:420px;order:-1}.nl{display:none}.mb{grid-template-columns:1fr;overflow:auto}.mb img{min-height:0;aspect-ratio:1/1}.search{width:100%}.search:focus{width:100%}.tools{width:100%}section{padding:64px 0}.hero{padding-top:90px}h1 em{text-align:right}}
+@media(max-width:520px){.card h3{font-size:.88rem}.card .t{padding:12px}.add{padding:7px 12px;font-size:.78rem}.price{font-size:1rem}.stats{gap:20px}.demo{display:none}}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="wrap">
+  <a href="#" class="logo">THE <b>BAG</b> SHOP</a>
+  <div class="nl"><a href="#shop">المنتجات</a><a href="#why">ليه إحنا</a><a href="#visit">الفرع</a></div>
+  <button class="cartbtn" id="openCart">🛍 السلة<i id="cnt">0</i></button>
+</div></nav>
+
+<header class="hero"><div class="wrap hg">
+  <div>
+    <div class="tag">وصل حديثاً · شنط مستوردة وجلد طبيعي</div>
+    <h1>شنطتك الجاية<em>Lady Bags Addicted</em></h1>
+    <p class="lead">أحدث موديلات الشنط الحريمي والمحافظ من The BAG SHOP الإسماعيلية. اختاري، ضيفي للسلة، وابعتي طلبك على واتساب في ثواني.</p>
+    <div class="btns"><a href="#shop" class="btn p">تسوقي الآن ↓</a><a href="https://wa.me/201014333999" class="btn g" target="_blank" rel="noopener">كلمينا واتساب</a></div>
+    <div class="stats"><div><b data-n="4400">+4,400</b><span>متابع على فيسبوك</span></div><div><b data-n="20">20</b><span>موديل متاح</span></div><div><b>🚚</b><span>شحن لكل المحافظات</span></div></div>
+  </div>
+  <div class="stack">
+    <div class="c c1"><img src="photos/p03.jpg" alt="شنطة"></div>
+    <div class="c c2"><img src="photos/p07.jpg" alt="شنطة"></div>
+    <div class="c c3"><img src="photos/p15.jpg" alt="شنطة"></div>
+  </div>
+</div></header>
+
+<div class="mq"><div id="mq"></div></div>
+
+<section id="shop"><div class="wrap">
+  <div class="sh rv">
+    <h2><small>The Collection</small>كل الموديلات</h2>
+    <div class="tools">
+      <div class="chips" id="chips"></div>
+      <input class="search" id="q" placeholder="ابحثي عن موديل...">
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="why" id="why"><div class="wrap">
+  <div class="sh rv"><h2><small>Why us</small>ليه تشتري من The BAG SHOP؟</h2></div>
+  <div class="wg">
+    <div class="w rv"><div class="ic">👜</div><h4>موديلات مستوردة</h4><p>تشكيلة بتتجدد باستمرار وبتتصور بجودة عالية قبل ما توصلك.</p></div>
+    <div class="w rv"><div class="ic">✨</div><h4>جلد طبيعي</h4><p>خامات مختارة بعناية تعيش معاكي سنين.</p></div>
+    <div class="w rv"><div class="ic">💬</div><h4>اطلبي من واتساب</h4><p>من غير تسجيل ولا تعقيد. السلة بتتحول لرسالة جاهزة.</p></div>
+    <div class="w rv"><div class="ic">🚚</div><h4>توصيل لحد البيت</h4><p>شحن لكل المحافظات والدفع عند الاستلام.</p></div>
+  </div>
+</div></section>
+
+<section id="visit"><div class="wrap store">
+  <div class="sg rv"><img src="photos/sign.jpg" alt="The BAG SHOP"></div>
+  <div class="rv">
+    <h2>زورينا في الإسماعيلية</h2>
+    <p>📍 شارع السلطان حسين، أمام كينج إدوارد وأديداس</p>
+    <p>📞 <a href="tel:01014333999">010 14333999</a> · <a href="tel:0643911880">064 3911880</a></p>
+    <p>أحذية وشنط حريمي · أحدث أنواع الشنط المستوردة والجلد الطبيعي</p>
+    <br><a class="btn p" href="https://wa.me/201014333999" target="_blank" rel="noopener">ابعتيلنا على واتساب</a>
+  </div>
+</div></section>
+
+<footer>© The BAG SHOP Ismailia · تصميم Remon Samir</footer>
+
+<a class="fw" href="https://wa.me/201014333999" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+<div class="demo">نسخة تجريبية</div>
+
+<div class="ov" id="ov"></div>
+<aside class="dr" id="dr">
+  <div class="dh"><span>سلة التسوق</span><button class="x" id="cl">✕</button></div>
+  <div class="items" id="items"></div>
+  <div class="df" id="df">
+    <input id="nm" placeholder="الاسم">
+    <input id="ph" placeholder="رقم الموبايل" inputmode="tel">
+    <textarea id="ad" rows="2" placeholder="العنوان بالتفصيل"></textarea>
+    <div class="tot"><span>الإجمالي</span><span id="tot">0 ج.م</span></div>
+    <button class="wa" id="send">إرسال الطلب على واتساب</button>
+  </div>
+</aside>
+
+<div class="md" id="md"><div class="ov on" style="position:absolute;opacity:1" id="mo"></div>
+  <div class="mb" style="position:relative;z-index:2" id="mbx"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const WA='201014333999';
+const P=[
+{id:1,n:'شنطة يد كانفاس أزرق سماوي بتفاصيل جلد',c:'شنط يد',p:950,img:'p01',b:'جديد'},
+{id:2,n:'شنطة يد كانفاس أسود بحمالات جلد بني',c:'شنط يد',p:950,img:'p02'},
+{id:3,n:'شنطة هاند باج بني مونوجرام بحزام كتف',c:'شنط يد',p:750,img:'p03',b:'الأكثر طلباً'},
+{id:4,n:'شنطة هاند باج كحلي مونوجرام بحزام كتف',c:'شنط يد',p:750,img:'p04'},
+{id:5,n:'شنطة هاند باج بيج مونوجرام بحزام جلد',c:'شنط يد',p:750,img:'p05'},
+{id:6,n:'شنطة هاند باج أبيض ورمادي مونوجرام',c:'شنط يد',p:750,img:'p06'},
+{id:7,n:'شنطة توت كانفاس بيج بخط أسود',c:'شنط توت',p:1100,img:'p07',b:'وصل حديثاً'},
+{id:8,n:'شنطة توت كانفاس بيج بخط أسود وكحلي',c:'شنط توت',p:1100,img:'p08'},
+{id:9,n:'شنطة توت كانفاس بيج بخط بني',c:'شنط توت',p:1100,img:'p09'},
+{id:10,n:'شنطة كانفاس بيج بحواف بورجوندي وحزام',c:'شنط كتف',p:1250,img:'p10'},
+{id:11,n:'شنطة كانفاس بيج بحواف كحلي وحزام',c:'شنط كتف',p:1250,img:'p11',b:'جديد'},
+{id:12,n:'شنطة دافل كلاسيك شطرنج بني',c:'شنط كتف',p:850,img:'p12'},
+{id:13,n:'شنطة توت جلد أحمر بخطوط جانبية',c:'شنط توت',p:1050,img:'p13',b:'الأكثر طلباً'},
+{id:14,n:'شنطة توت أسود بخطوط أحمر وأبيض',c:'شنط توت',p:1050,img:'p14'},
+{id:15,n:'شنطة كتف لامعة كريمي بيج',c:'شنط كتف',p:700,img:'p15'},
+{id:16,n:'شنطة بوكيت بني بحزام جلد',c:'شنط يد',p:850,img:'p16'},
+{id:17,n:'محفظة زيبر وردي',c:'محافظ',p:320,img:'p17'},
+{id:18,n:'محفظة زيبر أبيض',c:'محافظ',p:320,img:'p18'},
+{id:19,n:'محفظة زيبر بيج كلاسيك',c:'محافظ',p:350,img:'p19'},
+{id:20,n:'طقم محافظ زيبر 3 ألوان',c:'محافظ',p:850,img:'p20',b:'عرض'}
+];
+const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString('ar-EG')+' ج.م';
+let cart=JSON.parse(localStorage.getItem('bs_cart')||'{}'),cat='الكل',term='';
+/* marquee */
+$('#mq').innerHTML=Array(8).fill('<span>LADY BAGS ADDICTED</span><span>✦</span><span>شنط مستوردة</span><span>✦</span><span>جلد طبيعي</span><span>✦</span>').join('');
+/* chips */
+const cats=['الكل',...new Set(P.map(p=>p.c))];
+$('#chips').innerHTML=cats.map(c=>`<button class="chip ${c==='الكل'?'on':''}" data-c="${c}">${c}</button>`).join('');
+$('#chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));render()};
+$('#q').oninput=e=>{term=e.target.value.trim();render()};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+function render(){
+  const l=P.filter(p=>(cat==='الكل'||p.c===cat)&&(!term||p.n.includes(term)||p.c.includes(term)));
+  $('#grid').innerHTML=l.length?l.map(p=>`<article class="card" data-id="${p.id}">${p.b?`<span class="badge">${p.b}</span>`:''}
+  <div class="im" data-q="${p.id}"><img loading="lazy" src="photos/${p.img}.jpg" alt="${p.n}"><div class="qv">عرض سريع</div></div>
+  <div class="t"><div class="cat">${p.c}</div><h3>${p.n}</h3><div class="r"><div class="price">${fmt(p.p)}</div><button class="add" data-a="${p.id}">+ أضيفي</button></div></div></article>`).join(''):'<div class="empty">مفيش نتيجة. جربي كلمة تانية.</div>';
+  document.querySelectorAll('.card').forEach((c,i)=>{c.style.transitionDelay=(i%4)*70+'ms';io.observe(c)});
+}
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+function save(){localStorage.setItem('bs_cart',JSON.stringify(cart));drawCart()}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1800)}
+function add(id){cart[id]=(cart[id]||0)+1;save();const c=$('#cnt');c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop');toast('اتضافت للسلة ✓')}
+function drawCart(){
+  const ids=Object.keys(cart);let n=0,t=0;
+  $('#items').innerHTML=ids.length?ids.map(id=>{const p=P.find(x=>x.id==id),q=cart[id];n+=q;t+=q*p.p;
+   return `<div class="it"><img src="photos/${p.img}.jpg" alt=""><div><h5>${p.n}</h5><div class="p">${fmt(p.p)}</div><div class="q"><button data-m="${id}">−</button><span>${q}</span><button data-pl="${id}">+</button></div></div><button class="rm" data-r="${id}">🗑</button></div>`}).join(''):'<div class="ce">السلة فاضية 🛍<br>ضيفي موديل يعجبك</div>';
+  $('#cnt').textContent=n;$('#tot').textContent=fmt(t);$('#df').style.display=ids.length?'grid':'none';
+}
+$('#items').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.pl)cart[d.pl]++;if(d.m&&--cart[d.m]<=0)delete cart[d.m];if(d.r)delete cart[d.r];save()};
+function openCart(o){$('#dr').classList.toggle('on',o);$('#ov').classList.toggle('on',o)}
+$('#openCart').onclick=()=>openCart(true);$('#cl').onclick=$('#ov').onclick=()=>openCart(false);
+function qv(id){const p=P.find(x=>x.id==id);
+ $('#mbx').innerHTML=`<img src="photos/${p.img}.jpg" alt=""><div class="mi"><button class="x" id="mx">✕</button><div class="cat" style="color:var(--red);font-weight:700">${p.c}</div><h3>${p.n}</h3><div class="price">${fmt(p.p)}</div><p>موديل أصلي من تشكيلة The BAG SHOP، متاح للطلب فوراً.</p><ul><li>خامة عالية الجودة</li><li>تتصور بالحجم الحقيقي</li><li>شحن لكل المحافظات</li></ul><button class="btn p" id="ma" style="justify-content:center">أضيفي للسلة</button></div>`;
+ $('#md').classList.add('on');$('#mx').onclick=closeM;$('#ma').onclick=()=>{add(id);closeM()}}
+function closeM(){$('#md').classList.remove('on')}$('#mo').onclick=closeM;
+$('#grid').onclick=e=>{const a=e.target.closest('[data-a]');if(a){add(+a.dataset.a);return}const q=e.target.closest('[data-q]');if(q)qv(+q.dataset.q)};
+$('#send').onclick=()=>{
+  const ids=Object.keys(cart);if(!ids.length)return;
+  const nm=$('#nm').value.trim(),ph=$('#ph').value.trim(),ad=$('#ad').value.trim();
+  if(!nm||!ph||!ad){toast('من فضلك املي الاسم والموبايل والعنوان');return}
+  let t=0;const lines=ids.map(id=>{const p=P.find(x=>x.id==id),q=cart[id];t+=q*p.p;return `• ${p.n} × ${q} = ${q*p.p} ج.م`});
+  const m=`طلب جديد من الموقع 🛍\n${lines.join('\n')}\n\nالإجمالي: ${t} ج.م\nالاسم: ${nm}\nالموبايل: ${ph}\nالعنوان: ${ad}`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(m)}`,'_blank');
+};
+addEventListener('scroll',()=>$('#nav').classList.toggle('s',scrollY>30),{passive:true});
+document.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n;let s=null;const o=new IntersectionObserver(([e])=>{if(!e.isIntersecting)return;o.disconnect();const f=t=>{s=s||t;const k=Math.min((t-s)/1400,1);el.textContent=Math.round(n*(1-Math.pow(1-k,3))).toLocaleString('en')+(n>1000?'+':'');k<1&&requestAnimationFrame(f)};requestAnimationFrame(f)});o.observe(el)});
+render();drawCart();
+</script>
+</body>
+</html>
