@@ -232,6 +232,41 @@ footer{padding:44px 0 100px;border-top:1px solid var(--line);color:var(--mut);fo
   .hero-img img{height:40vh}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}}
+
+/* ---------- social + payment ---------- */
+footer .soc{display:flex;gap:14px;justify-content:center;margin-bottom:18px;flex-wrap:wrap}
+footer .soc a{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line2);padding:10px 22px;border-radius:99px;color:var(--txt);font-weight:700;transition:.35s var(--ease)}
+footer .soc a svg{width:18px;height:18px;fill:currentColor}
+footer .soc a:hover{background:var(--red);border-color:var(--red);transform:translateY(-3px)}
+footer .pm{margin-bottom:12px;font-size:.82rem}
+.soc2 a{text-decoration:underline;text-underline-offset:4px}
+#pay{position:fixed;inset:0;z-index:120;background:#000;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(24px);transition:.5s var(--ease)}
+#pay.on{opacity:1;visibility:visible;transform:none}
+.pay-top{position:sticky;top:0;z-index:2;padding:14px 22px;background:rgba(0,0,0,.72);backdrop-filter:blur(20px);border-bottom:1px solid var(--line)}
+.pay-wrap{max-width:680px;margin:auto;padding:44px 22px 80px}
+.pay-h{text-align:center;margin-bottom:30px}
+.pay-h small{color:var(--red);font-family:'Playfair Display',serif;font-style:italic;letter-spacing:3px;font-size:1rem}
+.pay-h h2{font-size:clamp(2rem,6vw,3.2rem);font-weight:900;letter-spacing:-1px;line-height:1.15;margin:6px 0 12px}
+.pay-h p{color:var(--mut)}.pay-h p b{color:var(--txt)}
+.pay-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--card);border:1px solid var(--line);padding:6px;border-radius:99px;margin-bottom:18px}
+.pay-tabs button{padding:11px 6px;border-radius:99px;font-weight:800;font-size:.86rem;color:var(--mut);transition:.35s var(--ease)}
+.pay-tabs button.on{background:var(--txt);color:#000}
+.pay-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 22px;text-align:center;animation:fadeup .5s var(--ease);position:relative}
+@keyframes fadeup{from{opacity:0;transform:translateY(12px)}}
+.phl{position:absolute;top:14px;inset-inline-start:14px;background:rgba(232,194,122,.14);color:var(--gold);border:1px solid rgba(232,194,122,.4);font-size:.7rem;font-weight:800;padding:3px 12px;border-radius:99px}
+.qr{width:min(260px,70vw);margin:14px auto 22px;background:#fff;border-radius:22px;padding:14px;box-shadow:0 30px 80px -30px rgba(238,59,43,.5)}
+.qr img{width:100%;border-radius:10px}
+.pay-card ol{text-align:start;color:#c9c9cd;padding-inline-start:22px;display:grid;gap:8px;font-size:.94rem}
+.pay-card ol b{color:#fff}
+.vnum{display:grid;gap:10px;justify-items:center;margin:26px 0}
+.vnum span{color:var(--mut);font-size:.88rem}
+.vnum b{font-size:clamp(1.7rem,7vw,2.4rem);letter-spacing:2px;font-weight:900}
+.vnum .btn{padding:10px 26px;font-size:.9rem}
+.cod{padding:20px 0}.cod .ic{font-size:2.6rem}.cod h3{font-size:1.5rem;font-weight:900;margin:8px 0}.cod p{color:var(--mut);max-width:420px;margin:auto}
+.pay-sum{margin-top:18px;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;font-size:.9rem;color:#c9c9cd;display:grid;gap:6px}
+.pay-sum h5{color:var(--txt);font-size:1rem;margin-bottom:4px}
+.pay-sum .tt{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px;margin-top:4px;color:var(--txt);font-size:1.05rem}
+.pay-go{width:100%;margin-top:20px}
 </style>
 </head>
 <body>
@@ -281,11 +316,11 @@ footer{padding:44px 0 100px;border-top:1px solid var(--line);color:var(--mut);fo
     <p>📍 شارع السلطان حسين، أمام كينج إدوارد وأديداس</p>
     <p>📞 <a href="tel:01014333999">010 14333999</a> · <a href="tel:0643911880">064 3911880</a></p>
     <p>أحذية وشنط حريمي · أحدث أنواع الشنط المستوردة والجلد الطبيعي</p>
-    <br><a class="btn p" href="https://wa.me/201014333999" target="_blank" rel="noopener">ابعتيلنا على واتساب</a>
+    <p class="soc2"><a href="#" class="fbl" target="_blank" rel="noopener">فيسبوك</a> · <a href="#" class="igl" target="_blank" rel="noopener">إنستجرام</a></p><br><a class="btn p" href="https://wa.me/201014333999" target="_blank" rel="noopener">ابعتيلنا على واتساب</a>
   </div>
 </div></section>
 
-<footer>© The BAG SHOP Ismailia · تصميم Remon Samir</footer>
+<footer><div class="soc"><a href="#" id="fb" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-1 .4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.5-.2-2.6 0-4.2 1.5-4.2 4.3v2.6H7.4v3.3h2.8V22z"/></svg>فيسبوك</a><a href="#" id="ig" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>إنستجرام</a></div><div class="pm">طرق الدفع: InstaPay · فودافون كاش · الدفع عند الاستلام</div>© The BAG SHOP Ismailia · تصميم Remon Samir</footer>
 </main>
 
 <!-- product detail page -->
@@ -312,11 +347,20 @@ footer{padding:44px 0 100px;border-top:1px solid var(--line);color:var(--mut);fo
     <button class="wa" id="send">إرسال الطلب على واتساب</button>
   </div>
 </aside>
+<div id="pay" role="dialog" aria-modal="true"><div class="pay-top"><button class="back" id="payBack"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg> رجوع</button></div><div class="pay-wrap" id="payBody"></div></div>
 <div class="toast" id="toast"></div>
 
 <script>
 const WA='201014333999';
-const P=[
+/* ===== PAYMENT SETTINGS: swap these 3 lines when the real assets arrive ===== */
+const PAY={
+  instapayImg:'payment/instapay-placeholder.svg', /* 1) replace with the real InstaPay barcode image path, e.g. 'payment/instapay.png' */
+  vodafone:'01X XXXX XXXX',                        /* 2) replace with the real Vodafone Cash number */
+  placeholder:true                                 /* 3) set to false to hide the "demo placeholder" labels */
+};
+const SOCIAL={fb:'https://www.facebook.com/323359404527824',ig:'https://www.instagram.com/' /* replace with the shop Instagram link */};
+
+let P=[
 {id:22,n:'شنطة هوبو كتف مع حزام قابل للفك - Calvin Klein',c:'شنط كتف',p:1150,img:'c1',b:'8 ألوان',v:[['أسود','c1','#1a1a1a'],['عنابي','c2','#7c1f35'],['زيتي','c3','#5d6a3a'],['كحلي','c4','#2a3566'],['فضي','c5','#a9a9ad'],['أبيض','c6','#f4f4f4'],['عسلي','c7','#bf7a2c'],['ذهبي','c8','#d8c08a']]},
 {id:21,n:'شنطة كتف مبطنة بسلسلة ذهبية ومعها بوك صغير (كود 34404)',c:'شنط كتف',p:1350,img:'q1',b:'وصل حديثاً',v:[['أبيض','q1','#f1ece6'],['برتقالي','q2','#c9573a'],['رمادي','q3','#7d635e'],['أسود','q4','#1a1a1a']]},
 {id:1,n:'شنطة يد كانفاس أزرق سماوي بتفاصيل جلد',c:'شنط يد',p:950,img:'p01',b:'جديد'},
@@ -340,6 +384,7 @@ const P=[
 {id:19,n:'محفظة زيبر بيج كلاسيك',c:'محافظ',p:350,img:'p19'},
 {id:20,n:'طقم محافظ زيبر 3 ألوان',c:'محافظ',p:850,img:'p20',b:'عرض'}
 ];
+const IMG=x=>/^(https?:|\/)/.test(x)?x:'photos/'+x+'.jpg';
 const pv=k=>{const [a,b]=String(k).split(':');return [P.find(x=>x.id==a),+b||0]};
 const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString('ar-EG')+' ج.م';
 let cart=JSON.parse(localStorage.getItem('bs_cart')||'{}'),cat='الكل',term='',sv={};
@@ -358,7 +403,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 function render(){
   const l=P.filter(p=>(cat==='الكل'||p.c===cat)&&(!term||p.n.includes(term)||p.c.includes(term)));
   $('#grid').innerHTML=l.length?l.map(p=>`<article class="card" data-id="${p.id}">${p.b?`<span class="badge">${p.b}</span>`:''}
-  <div class="im" data-q="${p.id}"><img loading="lazy" src="photos/${pimg(p)}.jpg" alt="${p.n}"><div class="qv">شوفي التفاصيل</div></div>
+  <div class="im" data-q="${p.id}"><img loading="lazy" src="${IMG(pimg(p))}" alt="${p.n}"><div class="qv">شوفي التفاصيل</div></div>
   <div class="t"><div class="cat">${p.c}</div><h3>${p.n}</h3>${dots(p)}<div class="r"><div class="price">${fmt(p.p)}</div><button class="add" data-a="${p.id}">+ أضيفي</button></div></div></article>`).join(''):'<div class="empty">مفيش نتيجة. جربي كلمة تانية.</div>';
   document.querySelectorAll('.card').forEach((c,i)=>{c.style.transitionDelay=(i%4)*70+'ms';io.observe(c)});
 }
@@ -370,7 +415,7 @@ function add(id){const k=id+':'+vi(id);cart[k]=(cart[k]||0)+1;save();['#cnt','#c
 function drawCart(){
   const ids=Object.keys(cart);let n=0,t=0;
   $('#items').innerHTML=ids.length?ids.map(id=>{const [p,v]=pv(id),q=cart[id];n+=q;t+=q*p.p;
-   return `<div class="it"><img src="photos/${p.v?p.v[v][1]:p.img}.jpg" alt=""><div><h5>${p.n}${p.v?' - '+p.v[v][0]:''}</h5><div class="p">${fmt(p.p)}</div><div class="q"><button data-m="${id}">−</button><span>${q}</span><button data-pl="${id}">+</button></div></div><button class="rm" data-r="${id}">🗑</button></div>`}).join(''):'<div class="ce">السلة فاضية 🛍<br>ضيفي موديل يعجبك</div>';
+   return `<div class="it"><img src="${IMG(p.v?p.v[v][1]:p.img)}" alt=""><div><h5>${p.n}${p.v?' - '+p.v[v][0]:''}</h5><div class="p">${fmt(p.p)}</div><div class="q"><button data-m="${id}">−</button><span>${q}</span><button data-pl="${id}">+</button></div></div><button class="rm" data-r="${id}">🗑</button></div>`}).join(''):'<div class="ce">السلة فاضية 🛍<br>ضيفي موديل يعجبك</div>';
   $('#cnt').textContent=n;$('#cnt2').textContent=n;$('#tot').textContent=fmt(t);$('#df').style.display=ids.length?'grid':'none';
 }
 $('#items').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
@@ -380,7 +425,7 @@ $('#openCart').onclick=()=>openCart(true);$('#pdpCart').onclick=()=>openCart(tru
 /* colour dots (grid + pdp) */
 document.addEventListener('click',e=>{const d=e.target.closest('[data-dp]');if(!d)return;const id=+d.dataset.dp;sv[id]=+d.dataset.di;const p=P.find(x=>x.id===id);
  document.querySelectorAll(`[data-dp="${id}"]`).forEach(b=>{b.classList.toggle('on',+b.dataset.di===sv[id]);const sp=b.parentElement&&b.parentElement.querySelector('span');if(sp)sp.textContent=p.v[sv[id]][0]});
- const card=document.querySelector(`.card[data-id="${id}"] img`);if(card)card.src='photos/'+pimg(p)+'.jpg';
+ const card=document.querySelector(`.card[data-id="${id}"] img`);if(card)card.src=IMG(pimg(p));
  swapPdpImg(p);});
 /* grid clicks: add or open product page */
 $('#grid').onclick=e=>{const a=e.target.closest('[data-a]');if(a){e.stopPropagation();add(+a.dataset.a);return}
@@ -388,13 +433,13 @@ $('#grid').onclick=e=>{const a=e.target.closest('[data-a]');if(a){e.stopPropagat
  const card=e.target.closest('.card');if(card)openPdp(+card.dataset.id)};
 /* ---------- product detail page ---------- */
 let pdpId=null;
-function swapPdpImg(p){const img=document.querySelector('#pdpImg');if(!img||!pdpId||pdpId!==p.id)return;img.classList.add('swap');const src='photos/'+pimg(p)+'.jpg';const pre=new Image();pre.onload=()=>{img.src=src;img.onload=()=>img.classList.remove('swap');setTimeout(()=>img.classList.remove('swap'),350)};pre.onerror=()=>{img.src=src;img.classList.remove('swap')};pre.src=src}
+function swapPdpImg(p){const img=document.querySelector('#pdpImg');if(!img||!pdpId||pdpId!==p.id)return;img.classList.add('swap');const src=IMG(pimg(p));const pre=new Image();pre.onload=()=>{img.src=src;img.onload=()=>img.classList.remove('swap');setTimeout(()=>img.classList.remove('swap'),350)};pre.onerror=()=>{img.src=src;img.classList.remove('swap')};pre.src=src}
 function openPdp(id){
   const p=P.find(x=>x.id==id);if(!p)return;pdpId=id;
   const rel=P.filter(x=>x.c===p.c&&x.id!==p.id).slice(0,4);
   $('#pdpBody').innerHTML=`
   <div class="pg">
-    <div class="pg-img">${p.b?`<span class="badge">${p.b}</span>`:''}<img id="pdpImg" src="photos/${pimg(p)}.jpg" alt="${p.n}"></div>
+    <div class="pg-img">${p.b?`<span class="badge">${p.b}</span>`:''}<img id="pdpImg" src="${IMG(pimg(p))}" alt="${p.n}"></div>
     <div class="pg-info">
       <div class="cat">${p.c}</div>
       <h1>${p.n}</h1>
@@ -411,7 +456,7 @@ function openPdp(id){
       <div class="pg-note"><div>🚚 توصيل سريع</div><div>💬 تأكيد الطلب على واتساب</div><div>↩️ استبدال خلال ١٤ يوم</div></div>
     </div>
   </div>
-  ${rel.length?`<div class="related"><h2>موديلات شبهها.</h2><div class="rel">${rel.map(r=>`<a href="#p/${r.id}"><img loading="lazy" src="photos/${r.v?r.v[0][1]:r.img}.jpg" alt="${r.n}"><div>${r.n}<span>${fmt(r.p)}</span></div></a>`).join('')}</div></div>`:''}
+  ${rel.length?`<div class="related"><h2>موديلات شبهها.</h2><div class="rel">${rel.map(r=>`<a href="#p/${r.id}"><img loading="lazy" src="${IMG(r.v?r.v[0][1]:r.img)}" alt="${r.n}"><div>${r.n}<span>${fmt(r.p)}</span></div></a>`).join('')}</div></div>`:''}
   <div class="buybar"><div class="in"><div class="pr">${fmt(p.p)}</div><button class="btn p" id="pgAddM">أضيفي للسلة</button></div></div>`;
   $('#pgAdd').onclick=()=>add(id);
   const m=$('#pgAddM');if(m)m.onclick=()=>add(id);
@@ -423,7 +468,7 @@ function openPdp(id){
     document.querySelectorAll(`[data-dpb="${id}"]`).forEach(x=>x.classList.toggle('on',+x.dataset.di===sv[id]));
     $('#pgColorName').textContent=p.v[sv[id]][0];
     document.querySelectorAll(`[data-dp="${id}"]`).forEach(x=>{x.classList.toggle('on',+x.dataset.di===sv[id]);const sp=x.parentElement&&x.parentElement.querySelector('span');if(sp)sp.textContent=p.v[sv[id]][0]});
-    const card=document.querySelector(`.card[data-id="${id}"] img`);if(card)card.src='photos/'+pimg(p)+'.jpg';
+    const card=document.querySelector(`.card[data-id="${id}"] img`);if(card)card.src=IMG(pimg(p));
     swapPdpImg(p);});
   if(location.hash!=='#p/'+id)history.pushState(null,'','#p/'+id);
   $('#pdp').classList.add('on');$('#pdp').scrollTop=0;document.body.style.overflow='hidden';
@@ -432,18 +477,45 @@ function closePdp(){pdpId=null;$('#pdp').classList.remove('on');document.body.st
 $('#pdpBack').onclick=()=>closePdp();
 addEventListener('hashchange',()=>{const m=location.hash.match(/^#p\/(\d+)/);if(m)openPdp(+m[1]);else closePdp()});
 document.querySelectorAll('[data-home]').forEach(a=>a.addEventListener('click',()=>{if(pdpId)closePdp()}));
-addEventListener('keydown',e=>{if(e.key==='Escape'){if(pdpId)closePdp();openCart(false)}});
+addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#pay').classList.contains('on')){closePay();return}if(pdpId)closePdp();openCart(false)}});
 /* checkout */
+document.querySelectorAll('#fb,.fbl').forEach(a=>a.href=SOCIAL.fb);document.querySelectorAll('#ig,.igl').forEach(a=>a.href=SOCIAL.ig);
+let payOrder=null;
 $('#send').onclick=()=>{
   const ids=Object.keys(cart);if(!ids.length)return;
   const nm=$('#nm').value.trim(),ph=$('#ph').value.trim(),ad=$('#ad').value.trim();
   if(!nm||!ph||!ad){toast('من فضلك املي الاسم والموبايل والعنوان');return}
   let t=0;const lines=ids.map(id=>{const [p,v]=pv(id),q=cart[id];t+=q*p.p;return `• ${p.n}${p.v?' - '+p.v[v][0]:''} × ${q} = ${q*p.p} ج.م`});
-  const m=`طلب جديد من الموقع 🛍\n${lines.join('\n')}\n\nالإجمالي: ${t} ج.م\nالاسم: ${nm}\nالموبايل: ${ph}\nالعنوان: ${ad}`;
-  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(m)}`,'_blank');
+  payOrder={lines,t,nm,ph,ad};openCart(false);openPay();
 };
+function openPay(){
+  const o=payOrder,PH=PAY.placeholder?'<span class="phl">نموذج تجريبي</span>':'';
+  $('#payBody').innerHTML=`<div class="pay-h"><small>خطوة أخيرة</small><h2>اختاري طريقة الدفع.</h2><p>إجمالي طلبك <b>${fmt(o.t)}</b>. اختاري الأنسب ليكي وبعدها أكدي الطلب على واتساب.</p></div>
+  <div class="pay-tabs" id="payTabs"><button class="on" data-m="instapay">InstaPay</button><button data-m="vodafone">فودافون كاش</button><button data-m="cod">الدفع عند الاستلام</button></div>
+  <div class="pay-card" id="payCard"></div>
+  <div class="pay-sum"><h5>ملخص الطلب</h5>${o.lines.map(l=>`<div>${l}</div>`).join('')}<div class="tt"><span>الإجمالي</span><b>${fmt(o.t)}</b></div></div>
+  <button class="btn w pay-go" id="payGo">${WASVG} <span id="payGoT"></span></button>`;
+  const draw=m=>{payOrder.m=m;
+   document.querySelectorAll('#payTabs button').forEach(b=>b.classList.toggle('on',b.dataset.m===m));
+   $('#payGoT').textContent=m==='cod'?'تأكيد الطلب على واتساب':'تم التحويل، أكدي على واتساب';
+   $('#payCard').innerHTML=m==='instapay'?`${PH}<div class="qr"><img src="${PAY.instapayImg}" alt="InstaPay barcode"></div><ol><li>افتحي تطبيق البنك أو InstaPay</li><li>اختاري "مسح الباركود" وصوري الكود</li><li>حولي مبلغ <b>${fmt(o.t)}</b></li><li>ابعتي سكرين شوت التحويل على واتساب المحل</li></ol>`
+   :m==='vodafone'?`${PH}<div class="vnum"><span>رقم فودافون كاش</span><b id="vn" dir="ltr">${PAY.vodafone}</b><button class="btn g" id="vcopy">نسخ الرقم</button></div><ol><li>افتحي تطبيق أنا فودافون أو اطلبي *9*7#</li><li>حولي مبلغ <b>${fmt(o.t)}</b> على الرقم ده</li><li>ابعتي سكرين شوت التحويل على واتساب المحل</li></ol>`
+   :`<div class="cod"><div class="ic">🚚</div><h3>ادفعي وانتي بتستلمي</h3><p>مفيش دفع دلوقتي. هتدفعي للمندوب نقدي لما الطلب يوصلك، والمحل هيأكد معاكي على واتساب.</p></div>`;
+   const c=$('#vcopy');if(c)c.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(PAY.vodafone.replace(/\s/g,''));toast('اتنسخ الرقم ✓')};};
+  $('#payTabs').onclick=e=>{const b=e.target.closest('button');if(b)draw(b.dataset.m)};
+  draw('instapay');
+  $('#payGo').onclick=()=>{const o=payOrder,lab={instapay:'InstaPay (هبعت سكرين شوت التحويل)',vodafone:'فودافون كاش (هبعت سكرين شوت التحويل)',cod:'الدفع عند الاستلام'}[o.m];
+   const m=`طلب جديد من الموقع 🛍\n${o.lines.join('\n')}\n\nالإجمالي: ${o.t} ج.م\nطريقة الدفع: ${lab}\nالاسم: ${o.nm}\nالموبايل: ${o.ph}\nالعنوان: ${o.ad}`;
+   window.open(`https://wa.me/${WA}?text=${encodeURIComponent(m)}`,'_blank');};
+  $('#pay').classList.add('on');$('#pay').scrollTop=0;document.body.style.overflow='hidden';
+}
+function closePay(){$('#pay').classList.remove('on');document.body.style.overflow=pdpId?'hidden':''}
+$('#payBack').onclick=closePay;
 addEventListener('scroll',()=>$('#nav').classList.toggle('s',scrollY>30),{passive:true});
 render();drawCart();
+fetch('/api/products',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(Array.isArray(d)&&d.length){P=d;
+  if(!cats.every(c=>c==='الكل'||P.some(p=>p.c===c))||P.some(p=>!cats.includes(p.c))){cats.length=0;cats.push('الكل',...new Set(P.map(p=>p.c)));$('#chips').innerHTML=cats.map(c=>`<button class="chip ${c===cat?'on':''}" data-c="${c}">${c}</button>`).join('')}
+  render();drawCart();const m=location.hash.match(/^#p\/(\d+)/);if(m)openPdp(+m[1])}}).catch(()=>{});
 {const m=location.hash.match(/^#p\/(\d+)/);if(m)openPdp(+m[1])}
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
