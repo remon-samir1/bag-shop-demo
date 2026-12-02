@@ -1,7 +1,8 @@
-const { list, put } = require('@vercel/blob');
 const PASS = process.env.ADMIN_PASSCODE || 'bagshop2026';
 const KEY = 'bagshop/products.json';
+const blob = () => import('@vercel/blob');
 async function readProducts() {
+  const { list } = await blob();
   const { blobs } = await list({ prefix: KEY });
   const b = blobs.find(x => x.pathname === KEY);
   if (!b) return null;
@@ -9,6 +10,11 @@ async function readProducts() {
   return r.ok ? r.json() : null;
 }
 async function writeProducts(arr) {
+  const { put } = await blob();
   await put(KEY, JSON.stringify(arr), { access: 'public', addRandomSuffix: false, allowOverwrite: true, contentType: 'application/json', cacheControlMaxAge: 60 });
 }
-module.exports = { PASS, readProducts, writeProducts, put };
+async function putFile(name, buf, type) {
+  const { put } = await blob();
+  return put(name, buf, { access: 'public', addRandomSuffix: true, contentType: type });
+}
+module.exports = { PASS, readProducts, writeProducts, putFile };
