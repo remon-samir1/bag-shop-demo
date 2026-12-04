@@ -1,4 +1,4 @@
-const PASS = process.env.ADMIN_PASSCODE || 'bagshop2026';
+const PASS = process.env.ADMIN_PASSCODE || require('crypto').randomUUID();
 const KEY = 'bagshop/products.json';
 const blob = () => import('@vercel/blob');
 async function readProducts() {
